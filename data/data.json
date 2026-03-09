@@ -1,0 +1,68 @@
+{
+	"products":[
+		{
+			"id": 1,
+			"title": "Men's Leather Jacket",
+			"price": 55.99,
+			"description": "High quality leather jacket for men. Stylish and comfortable.",
+			"category": "men's clothing",
+			"image": "./img/1.png"
+		},
+		{
+			"id": 2,
+			"title": "Women's Summer Dress",
+			"price": 39.99,
+			"description": "Lightweight summer dress, perfect for warm days.",
+			"category": "women's clothing",
+			"image": "./img/2.png"
+		},
+		{
+			"id": 3,
+			"title": "Running Shoes",
+			"price": 89.99,
+			"description": "Comfortable running shoes suitable for everyday sports.",
+			"category": "shoes",
+			"image": "./img/3.png"
+		},
+		{
+			"id": 4,
+			"title": "Smart Watch",
+			"price": 120.00,
+			"description": "Smart watch with fitness tracking and notifications.",
+			"category": "electronics",
+			"image": "./img/4.png"
+		},
+		{
+			"id": 5,
+			"title": "Wireless Headphones",
+			"price": 75.50,
+			"description": "Noise cancelling wireless headphones with high sound quality.",
+			"category": "electronics",
+			"image": "./img/5.png"
+		},
+		{
+			"id": 6,
+			"title": "Backpack",
+			"price": 45.00,
+			"description": "Durable backpack suitable for travel and school.",
+			"category": "bags",
+			"image": "./img/6.png"
+		},
+		{
+			"id": 7,
+			"title": "Casual T-Shirt",
+			"price": 19.99,
+			"description": "Cotton casual t-shirt for everyday use.",
+			"category": "men's clothing",
+			"image": "./img/7.png"
+		},
+		{
+			"id": 8,
+			"title": "Women's Handbag",
+			"price": 64.99,
+			"description": "Elegant handbag for daily and special occasions.",
+			"category": "bags",
+			"image": "./img/8.png"
+		}
+	]
+}
